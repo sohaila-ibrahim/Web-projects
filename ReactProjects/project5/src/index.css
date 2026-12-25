@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+.row {
+    @apply flex flex-wrap;
+}
+
+.sale {
+    @apply bg-red-500 text-white font-bold py-1 px-2 rounded absolute top-0 right-1;
+}
+
+.btn-outLine {
+    @apply transition-colors px-2 py-4 my-2 rounded-b-lg text-white font-bold w-full;
+}
