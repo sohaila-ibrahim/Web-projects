@@ -1,16 +1,53 @@
-# React + Vite
+# ADASA | عدسة
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An Arabic-language photography blog built with React. Readers can explore photography articles, search and filter the blog, and open individual articles.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Home, Blog, About, and article detail pages
+- Article search by title and filtering by category
+- Grid and list views for blog posts
+- Responsive navigation with a mobile menu
+- Arabic typography using the Tajawal font
+- A custom not-found page
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- React Router
+- Tailwind CSS
+- Vite
+- ESLint
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install Node.js and npm, then open a terminal in this project directory.
+
+```bash
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite.
+
+## Available commands
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create the production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+## Routes
+
+| Path | Page |
+| --- | --- |
+| `/` | Home |
+| `/blog` | Blog |
+| `/blog/:slug` | Article details |
+| `/about` | About |
+
+## Deployment
+
+The project includes a `vercel.json` rewrite for client-side routes. When importing this repository into Vercel, set the root directory to `ReactProjects/Adasa-psi` and use the Vite preset. The build command is `npm run build` and the output directory is `dist`.
